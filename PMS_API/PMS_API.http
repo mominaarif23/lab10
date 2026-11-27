@@ -1,0 +1,13 @@
+@PMS_API_HostAddress = http://localhost:5000
+
+### 1. Get All Products
+GET {{PMS_API_HostAddress}}/api/products
+Accept: application/json
+
+### 2. Get Product By ID
+GET {{PMS_API_HostAddress}}/api/products/1
+Accept: application/json
+
+### 3. Delete Product By ID
+DELETE {{PMS_API_HostAddress}}/api/products/1
+Accept: application/json
